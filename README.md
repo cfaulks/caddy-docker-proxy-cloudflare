@@ -7,7 +7,7 @@ enabled while Caddy obtains and renews certificates.
 
 ## Using the image
 
-Use `ghcr.io/cf1331/caddy-docker-proxy-cloudflare:latest` in your existing Caddy
+Use `ghcr.io/cfaulks/caddy-docker-proxy-cloudflare:latest` in your existing Caddy
 service. Docker selects the Linux AMD64 or ARM64 image for your server.
 
 Add the Cloudflare token to the **Caddy container's environment** and configure the
@@ -16,7 +16,7 @@ global option through labels on that container:
 ```yaml
 services:
   caddy:
-    image: ghcr.io/cf1331/caddy-docker-proxy-cloudflare:latest
+    image: ghcr.io/cfaulks/caddy-docker-proxy-cloudflare:latest
     environment:
       CLOUDFLARE_API_TOKEN: ${CLOUDFLARE_API_TOKEN:?Set the Cloudflare API token}
     labels:

@@ -94,7 +94,7 @@ def verify(image, architecture):
                     )
                 print("HTTP request routed from Docker labels", flush=True)
                 break
-            except (urllib.error.URLError, TimeoutError):
+            except (urllib.error.URLError, TimeoutError, ConnectionResetError):
                 time.sleep(1)
         else:
             raise AssertionError("Docker Proxy did not route a request within 45 seconds")

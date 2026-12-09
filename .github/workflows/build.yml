@@ -14,7 +14,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  IMAGE: ghcr.io/cf1331/caddy-docker-proxy-cloudflare
+  IMAGE: ghcr.io/cfaulks/caddy-docker-proxy-cloudflare
   BUILD_TAG: sha-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}
   STAGING_TAG: sha-${{ github.sha }}-${{ github.run_id }}
 
