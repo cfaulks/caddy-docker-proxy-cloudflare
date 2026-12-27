@@ -2,7 +2,7 @@ ARG CADDY_DOCKER_PROXY_VERSION=2.13.1
 # renovate: datasource=github-tags depName=caddy-dns/cloudflare
 ARG CLOUDFLARE_VERSION=v0.2.4
 
-FROM caddy:2.11.9-builder@sha256:cda07fe9d82728c7ac44d844306d435e98131423dc7b114f05a8a8ecfff94707 AS builder
+FROM caddy:2.11.9-builder@sha256:409a9e515de42fb07fda78ac23b0c37f75d6a039858c399cad3de5c1c97eeeeb AS builder
 ARG CADDY_DOCKER_PROXY_VERSION
 ARG CLOUDFLARE_VERSION
 RUN CGO_ENABLED=0 XCADDY_SETCAP=0 xcaddy build ${CADDY_VERSION} \
